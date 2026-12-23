@@ -26,11 +26,6 @@ THE FILE FORMATS
   Examples: Snake.pocket, Notes.pocket, Hello.pocket,
   StudioBlox.pocket, Rook-Clicker.pocket.
 
-.dpk - Developer Package Kit
-  Signed binary packages that install like an APK.
-  Not zip based, it's like an APK: magic bytes, signature
-  block, tampered files rejected. First one: Snake.dpk.
-
 ====================================================
 THE APPS (Android APKs)
 ====================================================
